@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/plan903L1"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/shape_background_grey">
+    
+    <TextView android:text="(903) JVN Arogya"  	
+    	android:id="@+id/plan903TextLabel"   
+    	android:layout_width="fill_parent"  
+    	android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textStyle="bold">
+    </TextView>
+    
+    	<ScrollView android:layout_height="fill_parent" 
+    		android:layout_width="fill_parent" 
+    		android:id="@+id/scroller" 
+    		android:padding="5dip">
+    		
+        	<LinearLayout android:id="@+id/plan903L2" 
+        		android:orientation="vertical" 
+        		android:layout_width="fill_parent" 
+        		android:layout_height="fill_parent" >
+        		
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/PinameTextLabel" 
+            		android:text="PI Name"  
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/PiNameEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="32" 
+            		android:inputType="text">         
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/ReltnPITextLabel" 
+            		android:text="Relation With PI" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/ReltnPISelection" 
+            		android:entries="@array/ReltnPI">
+            	</Spinner>
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan903ageTextLabel" 
+            		android:text="Age(18 to 65)" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan903ageEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/GenderTextLabel" 
+            		android:text="Gender" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner
+            		android:focusable="true"
+            		android:focusableInTouchMode="true" 
+            		android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/GenderSelection" 
+            		android:entries="@array/Gender">
+            	</Spinner>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan903premModeTextLabel" 
+            		android:text="Premium Mode" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner
+            	 	android:focusable="true"
+            		android:focusableInTouchMode="true"
+            		android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/plan903premModeSelection"
+            		android:entries="@array/PremMode903">
+            		>
+            	</Spinner>            	
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/hcbAmtTextLabel" 
+            		android:text="HCB Amount" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/hcbAmtEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="4" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp"	 
+            		android:id="@+id/plan903TrSATextLabel" 
+            		android:text="Term Rider SA"
+            	 	android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan903TrSAEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="6" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan903dabSaTextLabel" 
+            		android:text="DAB SUM" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan903dabSaEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="6" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/AddMembersTextLabel" 
+            		android:text="Additional family members to be covered" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/AddMembersEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>         	
+            	<!-- Changed by Pawan on 10-01-12 to add button .start -->
+            	<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingTop="12dp">	
+				<TableRow	
+					android:id="@+id/buttonTablerow1_903"
+					android:gravity="center">
+				
+					<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+					
+					<Button android:id="@+id/calculateBtn903"
+					android:layout_weight=".30"	
+	    			android:text="Calculate"
+	    			android:textSize="16sp"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>    			
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="8dp" 
+					android:layout_height="30dp">
+					</TextView>
+					
+	    			<Button android:id="@+id/backBtn903"	    			
+	    			android:layout_weight=".30"
+	    			android:text="Back"
+	    			android:textSize="16sp"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="8dp" 
+					android:layout_height="30dp">
+					</TextView>
+					
+	    			<Button android:id="@+id/resetBtn903"
+	    			android:textSize="16sp"
+	    			android:layout_weight=".30"
+	    			android:text="Reset"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button> 
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+					
+				</TableRow>	
+				<TableRow	
+					android:id="@+id/buttonTablerow1"
+					android:gravity="center"
+					android:paddingTop="12dp">
+				
+					<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+					
+					<Button android:id="@+id/goTo1stPageBtn903"
+					android:layout_weight=".30"	
+	    			android:text="Go to First Page"
+	    			android:textSize="16sp"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>    			
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp"
+					android:layout_width="8dp" 
+					android:layout_height="30dp">
+					</TextView>
+					
+	    			<Button android:id="@+id/nextBtn903"	    			
+	    			android:layout_weight=".30"
+	    			android:text="Next"
+	    			android:textSize="16sp"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap2"
+					android:textSize="16sp"
+					android:layout_width="8dp" 
+					android:layout_height="30dp">
+					</TextView>
+					
+	    			<Button android:id="@+id/prvBtn903"
+	    			android:textSize="16sp"
+	    			android:layout_weight=".30"
+	    			android:text="Previous"
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button> 
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap3"
+					android:textSize="16sp"
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+						
+				</TableRow>
+												
+			</TableLayout>
+			<!-- Changed by Pawan on 10-01-12 to add button .end -->
+        </LinearLayout>        
+    </ScrollView>        
+</LinearLayout>

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/plan165L1"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/shape_background_grey">
+    
+    <TextView android:text="(165) JVN SARAL"  	
+    	android:id="@+id/plan165NameTextLabel"   
+    	android:layout_width="fill_parent"  
+    	android:layout_height="wrap_content"
+        android:textColor="#ff4500"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textStyle="bold">
+    </TextView>
+    
+    	<ScrollView android:layout_height="fill_parent" 
+    		android:layout_width="fill_parent" 
+    		android:id="@+id/scroller" 
+    		android:padding="5dip">
+    		
+        	<LinearLayout android:id="@+id/plan165L2"        		
+        		android:layout_width="fill_parent" 
+        		android:layout_height="fill_parent" 
+        		android:orientation="vertical">
+        		
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165nameTextLabel" 
+            		android:text="Name"  
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165nameEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="32" 
+            		android:inputType="text">         
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165ageTextLabel" 
+            		android:text="Age(12 to 60)" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165ageEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>           	
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165termTextLabel" 
+            		android:text="Term" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165termEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165MonPreTextLabel" 
+            		android:text="Monthly Premium" 
+            		android:textColor="#000000">
+            	</TextView>            	
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165MonPreEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="7" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165DeathSumTextLabel" 
+            		android:text="Death Sum Assured" 
+            		android:textColor="#000000">
+            	</TextView>
+           	 	<EditText android:textSize="18sp" 
+           	 		android:layout_height="wrap_content" 
+           	 		android:id="@+id/plan165DeathSumEditField" 
+           	 		android:layout_width="fill_parent" 
+           	 		android:maxLength="11" 
+           	 		android:inputType="number">
+           	 	</EditText>
+           	 	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165dabTextLabel" 
+            		android:text="DAB Sum" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165dabEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="8" 
+            		android:inputType="number">
+            	</EditText>  
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp"	 
+            		android:id="@+id/plan165TermRiderSATextLabel" 
+            		android:text="Term Rider SA"
+            	 	android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/plan165TermRiderSAEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="10" 
+            		android:inputType="number">
+            	</EditText>         	
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165GrowthScenarioTextLabel" 
+            		android:text="Growth Scenario" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/plan165GrowthScenarioSelection" 
+            		android:entries="@array/GrowthScenario" >
+            	</Spinner>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165premiumModeTextLabel" 
+            		android:text="Premium Mode" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/plan165premiumModeSelection">
+            	</Spinner>           	
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/plan165mediRequirmentTextLabel" 
+            		android:text="Medical Requirement" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/plan165mediRequirmentSelection" 
+            		android:entries="@array/arrayYesNo">
+            	</Spinner> 
+            	<!-- Changed by Pawan on 06-01-12 to show button .start -->
+            	<LinearLayout
+		        android:orientation="vertical"
+		        android:layout_width="fill_parent"
+		        android:layout_height="wrap_content"
+		        android:gravity="center">
+					<TextView 
+				android:layout_width="5px" 
+				android:layout_height="25px">
+				</TextView>
+					<Button android:id="@+id/calPlan165Btn"
+					android:layout_weight=".30"	
+	    			android:text="Calculate"
+	    			android:textSize="18sp"
+	    			android:layout_width="100px"
+	    			android:layout_height="50px"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>    			
+	    		</LinearLayout>
+			<!-- Changed by Pawan on 06-01-12 to show button .end -->           	
+        </LinearLayout>  
+              
+    </ScrollView>        
+</LinearLayout>
+

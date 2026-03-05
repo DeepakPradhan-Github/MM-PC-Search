@@ -1,0 +1,4 @@
+Term	PremTerm	PremRateFirst	PremRateSub
+10	3	279.75	139.9
+10	4	301.9	92.9
+10	5	361.45	90.4

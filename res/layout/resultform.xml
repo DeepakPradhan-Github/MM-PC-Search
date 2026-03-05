@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/resultFormL1"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/shape_background_grey">
+    
+    <TextView android:text="PlanName" 
+    	android:id="@+id/resultFormPlanNameTextLabel" 
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#ff4500">
+   	</TextView>
+		<ScrollView	android:id="@+id/resultFormscroller"
+    		android:layout_width="fill_parent"
+    		android:layout_height="fill_parent">
+
+				<EditText android:id="@+id/resultEditField" 
+					android:layout_width="fill_parent" 
+					android:layout_height="fill_parent"
+					 android:background="@drawable/shape_background_grey">
+				</EditText>
+				
+		</ScrollView>
+</LinearLayout>
+

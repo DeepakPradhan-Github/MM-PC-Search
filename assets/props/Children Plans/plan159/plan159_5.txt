@@ -1,0 +1,3 @@
+Term	PremTerm	PremRate
+21	1	866.55
+21	13	104.35

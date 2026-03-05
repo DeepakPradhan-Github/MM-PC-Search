@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>	
+    <string name="hello">MOBILE MAGIC PREMIUM CALCULATOR</string>
+    <string name="app_name">MMPC</string>
+    <string name="header">Please select a plan</string>
+    <string-array name="PwbRider">
+    	<item>No</item>
+		<item>Yes</item>
+	</string-array>
+	<string-array name="PremMode903">
+    	<item>Yearly</item>
+		<item>Half-Yearly</item>
+		<item>Quarterly</item>
+		<item>Monthly</item>
+	</string-array>
+	 <string-array name="arrayYesNo">
+    	<item>Yes</item>
+		<item>No</item>
+	</string-array>	
+	 <string-array name="Gender">
+    	<item>Male</item>
+		<item>Female</item>
+	</string-array>	
+	<string-array name="AnnuityOption">
+    	<item>Returns of Purchase Price</item>
+		<item>Life Time</item>
+		<item>5 Year</item>
+		<item>10 Year</item>
+		<item>15 Year</item>
+		<item>20 Year</item>
+		<item>Increasing at 3%</item>
+		<item>Joint Life 50%</item>
+		<item>Joint Life 100%</item>
+	</string-array>
+	<string-array name="ReltnPI">    	
+		<item>Select</item>
+    	<item>Spouse</item>
+		<item>Son</item>
+		<item>Daughter</item>
+		<item>Father</item>
+		<item>Mother</item>
+		<item>Father In-Law</item>
+		<item>Mother In-Law</item>
+		
+	</string-array>
+	 <string-array name="annuitymode">
+    	<item>All</item>
+		<item>Yearly</item>
+		<item>Half-Yearly</item>
+		<item>Quarterly</item>
+		<item>Monthly</item>
+	</string-array>
+	
+	<string-array name="GrowthScenario">
+    	<item>6%</item>
+		<item>10%</item>
+		<item>Both</item>
+	</string-array>
+	  <string-array name="State">
+    	<item>Select State</item>
+        <item>Andaman and Nicobar Islands</item>
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chattisgarh"</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu and Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>New Delhi</item>
+        <item>Orissa</item>
+        <item>Pondicherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamilnadu</item>
+        <item>Tripura</item>
+        <item>Uttaranchal</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+	</string-array>
+	
+	<string-array  name="Make">
+		<item >Select Vendor</item>		
+		<item >LG</item>
+		<item >Motorola</item>
+		<item >Samsung</item>
+		<item >Sony Ericsson</item>
+		<item >Micromax</item>		
+		<item >HTC</item>
+		<item >Spice</item>
+		<item >Other</item>   	
+	</string-array>
+	
+	<string-array name="payMode">
+    	<item>Master / Visa Credit Card</item>
+		<item>Cash</item>
+	</string-array>
+	
+	<string-array name="software">
+    	<item>Insurance Calc</item>
+		<item>Premium Calc</item>
+		<item>Need Analysis</item>
+		<item>IC + NAC</item>
+		<item>PC + IC + NAC</item>
+	</string-array>
+	<style name="AlertDialogCustom">
+        <item name="android:textColor">#0000FF</item>
+        <item name="android:typeface">monospace</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="ListFont" parent="@android:style/Widget.ListView">
+    <item name="android:textColor">#000000</item>
+    <item name="android:typeface">sans</item>
+</style>
+ <style name="fontStyle">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+       
+    </style>
+   
+ <style name="fontStyleSubTitle">
+        <item name="android:textColor">#000000</item>
+        <item name="android:textStyle">bold</item>
+        
+    </style>
+ <style name="fontStyleAll">
+        <item name="android:textColor">#000000</item> 
+    </style>
+    
+ <color name="gray">#DEDEDE</color>
+ <color name="skyBlue">#C6E2FF</color>
+ <!-- Changed by Pawan on 18-02-12 to add search data.start-->
+  <string-array name="countries_array">
+        <item>plan90</item>
+        <item>90</item>
+        <item>Marriage/Education Annuity with profit plan</item>
+        <item>plan102</item>
+        <item>102</item>
+        <item>Jeevan Kishore</item>
+        <item>plan103</item>
+        <item>103</item>
+        <item>Jeevan Chhaya</item>
+        <item>plan159</item>
+        <item>159</item>
+        <item>Komal Jeevan</item>
+        <item>plan168</item>
+        <item>168</item>
+        <item>Jeevan Anurag</item>
+        <item>plan184</item>
+        <item>184</item>
+        <item>Child Career Plan</item>
+    	<item>plan185</item>
+        <item>185</item>
+        <item>Child Future Plan</item>
+    </string-array> 
+<!-- Changed by Pawan on 18-02-12 to add search data.end-->
+</resources>

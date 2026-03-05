@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" 	
+ 	android:layout_width="fill_parent" 	
+ 	android:layout_height="fill_parent"
+ 	android:background="@drawable/shape_background_grey"> 	
+	<LinearLayout 
+	android:orientation="vertical" 
+	android:layout_width="fill_parent" 
+	android:layout_height="fill_parent"
+	android:padding="10dp" > 
+		<TextView android:id="@+id/disclaimertext" 
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:textSize ="18sp" 
+		android:text="THE SOFTWARE IS PROVIDED 'AS IS'."
+		android:textColor="#000000"/>
+		<TextView android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:textSize ="18sp" 
+		android:text="DATACOMP AND ITS AFFILIATES DO NOT WARRANT THAT:"
+		android:textColor="#000000"/>
+		<TextView android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:textSize ="18sp" 
+		android:text="a) YOUR USE OF THE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE, "
+		android:textColor="#000000"/>
+		<TextView android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:textSize ="18sp" 
+		android:text="b) THE SOFTWARE WILL MEET YOUR REQUIREMENTS, OR"
+		android:textColor="#000000"/>
+		<TextView android:layout_width="wrap_content" 
+		android:layout_height="wrap_content" 
+		android:textSize ="18sp" 
+		android:text="c) THE SOFTWARE WILL OPERATE WITH THE HARDWARE OR SOFTWARE CONFIGURATION YOU CHOOSE. NO REFUNDS ON THE PURCHASE OF THIS SOFTWARE SHALL BE ENTERTAINED UNDER ANY CIRCUMSTANCES. THE USE OF THIS APPLICATION IS ALSO SUBJECT TO YOUR ACCEPTANCE OF TERMS PRINTED ON THE LICENCE CARD."
+		android:textColor="#000000"/>
+		
+		<TableLayout android:layout_width="fill_parent" 
+		android:layout_height="wrap_content" 
+		android:verticalSpacing="0dp" 
+		android:paddingTop="12dp">
+			<TableRow android:id="@+id/buttonTablerow1" 
+			android:gravity="center">
+  				<TextView android:id="@+id/btnGap" 
+  				android:layout_width="5dp" 
+  				android:layout_height="50dp" /> 
+  				<Button android:id="@+id/AcceptButton" 
+  				android:layout_weight=".30" 
+  				android:text="Accept" 
+  				android:layout_width="100dp" 
+  				android:layout_height="50dp" 
+  				android:textStyle="bold" 
+  				android:background="@drawable/cool_button" /> 
+  				<TextView android:id="@+id/btnGap" 
+  				android:layout_width="8dp" 
+  				android:layout_height="30dp" /> 
+  				<Button android:id="@+id/RejectButton" 
+  				android:layout_weight=".30" 
+  				android:text="Reject" 
+  				android:layout_width="100dp" 
+  				android:layout_height="50dp" 
+  				android:textStyle="bold" 
+  				android:background="@drawable/cool_button" /> 
+  			</TableRow>
+  		</TableLayout>
+	</LinearLayout>	
+</ScrollView>
+	

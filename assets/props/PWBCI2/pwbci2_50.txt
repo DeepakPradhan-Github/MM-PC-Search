@@ -1,0 +1,3 @@
+RideTerm	10	10
+RideRate		
+8.9		

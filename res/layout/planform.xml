@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/L1"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/shape_background_grey">
+    
+    <TextView android:text="PlanName"  	
+    	android:id="@+id/planNameTextLabel"   
+    	android:layout_width="fill_parent"  
+    	android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textStyle="bold">
+    </TextView>
+    
+    	<ScrollView android:layout_height="fill_parent" 
+    		android:layout_width="fill_parent" 
+    		android:id="@+id/scroller" 
+    		android:padding="5dip">
+    		
+        	<LinearLayout android:id="@+id/L2" 
+        		android:orientation="vertical" 
+        		android:layout_width="fill_parent" 
+        		android:layout_height="fill_parent" >
+        		
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/nameTextLabel" 
+            		android:text="Name"  
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/nameEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="32" 
+            		android:inputType="text">         
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/ageTextLabel" 
+            		android:text="Age" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/ageEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/proposerAgeTextLabel" 
+            		android:text="Proposer's Age" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/proposerAgeEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp"	 
+            		android:id="@+id/partnerAgeTextLabel" 
+            		android:text="Partner's Age"
+            	 	android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/partnerAgeEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/termTextLabel" 
+            		android:text="Term" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/termEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/pptTextLabel" 
+            		android:text="PPT" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/pptEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="2" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/sumTextLabel" 
+            		android:text="Sum Assured" 
+            		android:textColor="#000000">
+            	</TextView>
+           	 	<EditText android:textSize="18sp" 
+           	 		android:layout_height="wrap_content" 
+           	 		android:id="@+id/sumEditField" 
+           	 		android:layout_width="fill_parent" 
+           	 		android:maxLength="10" 
+           	 		android:inputType="number">
+           	 	</EditText>
+           	 	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/dabTextLabel" 
+            		android:text="DAB Sum" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/dabEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="10" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/riderSumTextLabel" 
+            		android:text="Term Rider SA" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/riderSumEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="7" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/cirSumTextLabel" 
+            		android:text="CIR SA" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<EditText android:textSize="18sp" 
+            		android:layout_height="wrap_content" 
+            		android:id="@+id/cirSumEditField" 
+            		android:layout_width="fill_parent" 
+            		android:maxLength="7" 
+            		android:inputType="number">
+            	</EditText>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/pwbTextLabel" 
+            		android:text="PWB Rider" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner
+            		android:focusable="true"
+            		android:focusableInTouchMode="true" 
+            		android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/pwbSelection"
+            		android:entries="@array/PwbRider">
+            	</Spinner>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/premiumModeTextLabel" 
+            		android:text="Premium Mode" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/premiumModeSelection">            		
+            	</Spinner>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/calculateReturnsTextLabel" 
+            		android:text="Calculate Returns" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/calculateReturnsSelection" 
+            		android:entries="@array/arrayYesNo">
+            	</Spinner>
+            	
+            	<TextView android:layout_height="wrap_content" 
+            		android:layout_width="wrap_content" 
+            		android:textSize="18sp" 
+            		android:id="@+id/mediRequirmentTextLabel" 
+            		android:text="Medical Requirement" 
+            		android:textColor="#000000">
+            	</TextView>
+            	<Spinner android:layout_height="wrap_content" 
+            		android:layout_width="fill_parent" 
+            		android:id="@+id/mediRequirmentSelection" 
+            		android:entries="@array/arrayYesNo">
+            	</Spinner>
+            	<!-- Changed by Pawan on 06-01-12 to show button .start -->
+            	<LinearLayout
+		        android:orientation="vertical"
+		        android:layout_width="fill_parent"
+		        android:layout_height="wrap_content"
+		        android:gravity="center">
+					<TextView 
+				android:layout_width="5px" 
+				android:layout_height="25px">
+				</TextView>
+					<Button android:id="@+id/calPlanformBtn"
+					android:layout_weight=".30"	
+	    			android:text="Calculate"
+	    			android:textSize="18sp"
+	    			android:layout_width="100px"
+	    			android:layout_height="50px"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>    			
+	    		</LinearLayout>
+			<!-- Changed by Pawan on 06-01-12 to show button .end --> 
+        </LinearLayout>
+        
+    </ScrollView>
+        
+</LinearLayout>
+

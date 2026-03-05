@@ -1,0 +1,3 @@
+Term	PremTerm	PremRate
+22	14	96.45
+22	1	840.25

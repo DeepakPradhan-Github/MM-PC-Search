@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="@drawable/shape_background_grey">	
+	
+	<LinearLayout
+	android:id="@+id/mainmenu"
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">		
+		<TextView
+	        android:id="@+id/mywidget1"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentRight="true"
+	        android:lines="1"
+	        android:ellipsize="marquee"
+	        android:fadingEdge="horizontal"
+	        android:marqueeRepeatLimit="marquee_forever"
+	        android:scrollHorizontally="true"
+	        android:focusable="true"
+	        android:focusableInTouchMode="true"
+	        android:textSize="16sp"
+	        android:textColor="#FFFFFF"
+	        android:text="             Mobile Magic - Premium Calculator  by DATACOMP WEB TECHNOLOGIES (I) PVT. LTD." />	     
+   		   
+  </LinearLayout> 
+  
+
+	  <GridView
+		android:id="@+id/gvMain1"
+		android:minHeight="200sp"
+		android:minWidth="100sp"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:numColumns="2"			
+		android:columnWidth="60dp"
+		android:gravity="center"
+		android:stretchMode="columnWidth"
+		android:padding="5dp"
+		android:verticalSpacing="10dp"
+		android:horizontalSpacing="10dp"
+	/>	
+	
+        
+</LinearLayout>

@@ -1,0 +1,5 @@
+TermRange	18	20
+PremRate		
+77.45		
+74.3		
+71.5		

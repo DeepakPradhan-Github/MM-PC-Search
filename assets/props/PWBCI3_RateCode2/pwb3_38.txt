@@ -1,0 +1,7 @@
+RideTerm	RidePremTerm	RideRate
+10	6	1.05
+10	10	2.4
+15	6	1.05
+15	15	4.45
+20	6	1.05
+20	20	6.9

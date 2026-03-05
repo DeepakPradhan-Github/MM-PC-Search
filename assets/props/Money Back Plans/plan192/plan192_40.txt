@@ -1,0 +1,3 @@
+Term	PremRate
+15	81.35
+20	67

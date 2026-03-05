@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" 
+ 	android:id="@+id/commissionFormID"
+ 	android:layout_width="fill_parent" 
+ 	android:layout_below="@+id/ImageView02"
+ 	android:layout_height="fill_parent"
+ 	android:verticalSpacing="0dp"
+ 	android:background="#FFFFFF">
+ 
+ 		<LinearLayout android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:orientation="vertical" 
+    			android:verticalSpacing="0dp">     			
+			
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingBottom="12dp"	
+    			android:gravity="center">
+    			 
+					
+				<TableRow
+				 android:gravity="center"
+				 android:background="#26466D">
+				
+					<TextView 
+						android:id="@+id/commPlanName"										 
+						android:layout_width="wrap_content" 
+						android:layout_height="wrap_content"
+						android:textSize="16sp"
+						android:textAppearance="@style/fontStyle"
+						android:textColor="#FFFFFF"
+						android:paddingBottom="1dp"
+					    android:paddingTop="1dp"					   
+					    android:gravity="center">							
+					</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			>	
+				<TableRow
+				android:background="#5190ED">
+					
+						<TextView android:text="Basic Details:" 
+							android:textSize="16sp"
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"		
+							android:paddingBottom="2dp"
+							android:paddingTop="3dp"
+							android:paddingLeft="10dp"							
+							>
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				 android:background="#C6E2FF"
+				 android:id="@+id/commSARow"
+				 >
+				 	
+						<TextView android:text="Sum Assured" 
+							android:textSize="16sp"
+							android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/commSA" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">
+    			
+    			<TableRow
+				 android:background="#DEDEDE"
+				 android:id="@+id/commTermRow"
+				 >
+				 	
+						<TextView android:text="Term"
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-"
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/commTerm" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				 android:background="#C6E2FF"
+				 android:id="@+id/commPPTRow">
+				 	
+						<TextView android:text="Prem. Paying Term" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/commPPT" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+					
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"    		
+    			android:stretchColumns="0,1">	
+				<TableRow
+				 android:background="#DEDEDE"
+				 android:id="@+id/commPremiumLabelRow1">
+				 	
+						<TextView android:id="@+id/commPremiumLabel1" 
+							android:text="Premium (P.a)" 
+							android:textSize="16sp"
+							android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center">
+						</TextView>
+						<TextView android:id="@+id/commPremiumData1" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>	
+				
+				<TableRow
+				 android:background="#C6E2FF"
+				 android:id="@+id/commPremiumLabelRow2">
+				 	
+						<TextView android:id="@+id/commPremiumLabel2" 
+							android:text="Annual Prem (Subsequent Yr.)" 
+							android:textSize="16sp"
+							android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center">
+						</TextView>
+						<TextView android:id="@+id/commPremiumData2" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+			<TextView 
+				android:layout_width="fill_parent" 
+				android:layout_height="12dp"
+				android:layout_weight="1.0">				
+			</TextView>
+			
+				<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp">	
+				<TableRow
+				android:id="@+id/commReceiveRow"
+				android:background="#5190ED">
+					
+						<TextView android:text="Commission Receivable (Rs):" 
+						android:textSize="16sp"
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"		
+							android:paddingBottom="2dp"
+							android:paddingTop="3dp"
+							android:paddingLeft="10dp"							
+							>
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+					<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				android:id="@+id/comm1stYrRow"								
+				 >
+				 	
+						<TextView android:id="@+id/firstComm"
+						    android:text="1st year"
+						    android:textSize="16sp"
+						    android:layout_weight=".30"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/firstCommData" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow				
+				 android:id="@+id/commBonusRow">				 
+				 	
+						<TextView android:text="" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:id="@+id/commBonus"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/commBonusData" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow				
+				 android:id="@+id/comm2ndRow"
+				 >
+				 	
+						<TextView android:text="" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:id="@+id/secondComm"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/secondCommData" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+					
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"    			
+    			android:stretchColumns="0,1">	
+				<TableRow				
+				 android:id="@+id/comm3rdRow"
+				 >
+						<TextView android:text="" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:id="@+id/thirdComm"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/thirdCommData" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+				
+					
+				<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				android:id="@+id/totalCommRecRow"						 
+				 >
+				 	
+						<TextView 
+						    android:text="Total Receivable during the policy term"
+						    android:textSize="16sp"
+						    android:layout_weight=".30"
+						    android:id="@+id/totalComm"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp"
+						android:layout_weight=".30"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/totalCommData" 
+						android:textSize="16sp"
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleSubTitle"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+									
+		</LinearLayout>
+		
+ 	</ScrollView>

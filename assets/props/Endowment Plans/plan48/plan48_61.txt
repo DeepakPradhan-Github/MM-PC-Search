@@ -1,0 +1,4 @@
+Term	PremTerm	PremRate
+5	1	978.8
+10	5	208.7
+10	1	878

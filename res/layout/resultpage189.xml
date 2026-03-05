@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+ 	<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" 
+ 	android:id="@+id/plan189ScrollView01"
+ 	android:layout_width="fill_parent" 
+ 	android:layout_below="@+id/ImageView01"
+ 	android:layout_height="fill_parent"
+ 	android:verticalSpacing="0dp"
+ 	android:background="#FFFFFF">
+ 
+ 		<LinearLayout android:id="@+id/resultPage189"
+ 				android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:orientation="vertical" 
+    			android:verticalSpacing="0dp"> 			
+    			    	
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingBottom="12dp"
+    			android:gravity="center">	
+    			
+				<TableRow
+				android:background="#26466D"
+				android:gravity="center">
+					<TextView android:text="JEEVAN AKSHAY (Plan No. 189)" 
+					android:textSize="16sp" 
+						android:layout_width="wrap_content" 
+						android:layout_height="wrap_content"
+						android:textAppearance="@style/fontStyle"
+						android:textColor="#FFFFFF"
+						android:paddingBottom="1dp"
+					    android:paddingTop="1dp"
+					    android:gravity="center">							
+					</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			>	
+				<TableRow
+				android:background="#5190ED">
+					
+						<TextView android:text="Basic Details:" 
+						android:textSize="16sp" 
+						android:layout_weight="1" 
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"		
+							android:paddingBottom="2dp"
+							android:paddingTop="3dp"
+							android:paddingLeft="10dp"							
+							>
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				 android:background="#DEDEDE"
+				 >
+				 	
+						<TextView android:text="Age (Yrs)" 
+						android:textSize="16sp" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30" 
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189age" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">
+    			
+    			<TableRow
+				 android:background="#C6E2FF"
+				 >
+				 	
+						<TextView android:text="Premium Budget" 
+						android:textSize="16sp" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:layout_width="match_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189PremiumBudgetTextField" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>				
+				
+				<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingTop="6dp">	
+				<TableRow
+				android:id="@+id/plan189AnnuityOptionTableTow"
+				android:background="#5190ED">
+					
+						<TextView android:text="Annuity Option:" 
+						android:textSize="16sp" 
+						android:layout_weight="1" 
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"		
+							android:paddingBottom="2dp"
+							android:paddingTop="3dp"
+							android:paddingLeft="10dp"							
+							>
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			
+					<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				android:id="@+id/plan189AnnuityOptionTableTow"
+				android:background="#DEDEDE"				
+				 >
+				 	
+						<TextView android:id="@+id/plan189AnnuityOptionTextField"
+						    android:text="Data for Annuity Option"
+						    android:textSize="16sp" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						
+				</TableRow>									
+			</TableLayout>			
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingTop="6dp">	
+				<TableRow
+				android:background="#5190ED">
+					
+						<TextView android:text="Premium Payable (Rs): " 
+						android:textSize="16sp" 
+						android:layout_weight="1"
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleSubTitle"		
+							android:paddingBottom="2dp"
+							android:paddingTop="3dp"
+							android:paddingLeft="10dp"							
+							>
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+					
+				<TableLayout 				
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow
+				android:id="@+id/plan189ylyTableTow"				 
+				 >
+				 	
+						<TextView 
+						    android:text="Yearly"
+						    android:textSize="16sp" 
+						    android:id="@+id/plan189ypremText"
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30"
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+						android:id="@+id/plan189ypremLine"
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189yprem" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow				
+				 android:id="@+id/plan189hlyTableTow"
+				 >
+				 	
+						<TextView android:text="Half Yearly" 
+						android:textSize="16sp" 
+							android:id="@+id/plan189hpremText" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30" 
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp"
+							>
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:id="@+id/plan189hpremLine" 
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189hprem" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1">	
+				<TableRow				 
+				 android:id="@+id/plan189qlyTableTow"
+				 >
+				 	
+						<TextView android:text="Quarterly" 
+						android:textSize="16sp" 
+							android:id="@+id/plan189qpremText" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30" 
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:id="@+id/plan189qpremLine" 
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189qprem" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>
+					
+				<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="fill_parent"
+    			android:layout_weight="1"
+    			android:stretchColumns="0,1"
+    			>	
+				<TableRow				
+				 android:id="@+id/plan189mlyTableTow"
+				 >
+				 	
+						<TextView android:text="Monthly" 
+						android:textSize="16sp" 
+							android:id="@+id/plan189mpremText" 
+							android:layout_width="120dp" 
+							android:layout_height="wrap_content"
+							android:layout_weight=".30" 
+							android:textAppearance="@style/fontStyleAll"
+							android:paddingLeft="10dp">
+						</TextView>
+						<TextView android:text="-" 
+						android:textSize="16sp" 
+						android:layout_weight=".30"
+							android:id="@+id/plan189mpremLine" 
+							android:layout_width="fill_parent" 
+							android:layout_height="wrap_content"
+							android:textAppearance="@style/fontStyleAll"
+							android:gravity="center"
+							>
+						</TextView>
+						<TextView android:id="@+id/plan189mprem" 
+						android:textSize="16sp" 
+							android:layout_width="150dp" 
+							android:layout_height="fill_parent"
+							android:textAppearance="@style/fontStyleAll"							
+							android:gravity="right"
+							android:layout_weight=".30"
+							android:paddingRight="10dp">
+						</TextView>
+				</TableRow>									
+			</TableLayout>				
+				
+			<TableLayout 
+    			android:layout_width="fill_parent"
+    			android:layout_height="wrap_content"
+    			android:verticalSpacing="0dp"
+    			android:paddingTop="12dp">	
+				<TableRow	
+					android:id="@+id/buttonTablerow1"
+					android:gravity="center">
+				
+					<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp" 
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+					
+					<Button android:id="@+id/SmsComposer"
+					android:layout_weight=".30"	
+	    			android:text="Send SMS"
+	    			android:textSize="16sp" 
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>    			
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp" 
+					android:layout_width="8dp" 
+					android:layout_height="30dp">
+					</TextView>
+					
+	    			<Button android:id="@+id/callButton"
+	    			android:layout_weight=".30"
+	    			android:text="Call"
+	    			android:textSize="16sp" 
+	    			android:layout_width="100dp"
+	    			android:layout_height="50dp"
+	    			android:textStyle="bold"
+	    			android:background="@drawable/cool_button">
+	    			</Button>
+	    			
+	    			<TextView 
+					android:id="@+id/btnGap"
+					android:textSize="16sp" 
+					android:layout_width="5dp" 
+					android:layout_height="50dp">
+					</TextView>
+					
+				</TableRow>									
+			</TableLayout>					
+		</LinearLayout>
+		
+ 	</ScrollView>	
+
+

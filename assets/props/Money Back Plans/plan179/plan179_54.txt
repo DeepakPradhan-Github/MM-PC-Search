@@ -1,0 +1,2 @@
+Term	PremRate
+12	117.8
